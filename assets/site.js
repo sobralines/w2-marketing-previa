@@ -28,3 +28,5 @@ if (copiar && navigator.clipboard) {
     copiar.textContent = 'Link copiado';
   });
 }
+// fecha o menu do celular ao escolher uma secao
+document.querySelector('.menu')?.addEventListener('click', (e) => { if (e.target.closest('a')) e.currentTarget.open = false; });
