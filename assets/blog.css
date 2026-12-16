@@ -66,7 +66,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .trilha.avulsa h3,.trilha.avulsa b{color:var(--suave)}
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference){
-    .trilha ol::before{animation:traca both linear;animation-timeline:view();animation-range:entry 10% cover 45%}
+    .trilha ol::before{animation:traca both linear;animation-timeline:view();animation-range:entry 0% entry 100%}
   }
 }
 @keyframes traca{from{transform:scaleX(.04)}to{transform:scaleX(1)}}
